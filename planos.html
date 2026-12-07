@@ -8,36 +8,19 @@
   <!-- Google Fonts - Tipografia Melhorada -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://kit.fontawesome.com/a2d9b62c7a.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="redesign.css">
+  <script src="navigation.js" defer></script>
+
 </head>
 <body>
-  <header>
-    <div class="container">
-      <img src="imagens/logo.png" alt="Logo do Vilarejo" class="logo" />
-      <nav>
-        <ul>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="clubes.html">Clubes</a></li>
-          <li><a href="livros.html">Livros</a></li>
-          <li><a href="social.html">Social</a></li>
-          <li><a href="planos.html">Planos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><header class="site-header"><div class="container"><a class="brand" href="index.html" aria-label="Vilarejo — início"><img src="formacao/assets/vilarejo-logo.png" alt="Vilarejo" class="logo"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu <span aria-hidden="true">☰</span></button><nav id="site-menu" aria-label="Navegação principal"><ul><li><a href="index.html">Início</a></li><li><a href="clubes.html">Clubes</a></li><li><a href="livros.html">Livros</a></li><li><a href="social.html">Social</a></li><li><a href="planos.html" aria-current="page">Planos</a></li><li><a href="formacao/">Formação</a></li><li><a href="contato.html">Contacto</a></li></ul></nav></div></header>
 
-  <main class="fade-in">
-    <h2>Planos e Valores</h2>
+  <main id="conteudo" class="fade-in">
+    <p class="eyebrow">FAZER PARTE</p><h1>Escolha o seu<br><em>ritmo de leitura.</em></h1><p class="lead">Planos para continuar a descobrir histórias e partilhar boas conversas.</p>
 
-    <ul>
-      <li><strong>Mensal:</strong> € 25 |  1 encontro</li>
-      <li><strong>Semestral:</strong> € 130 | 6 encontros</li>
-      <li><strong>Anual:</strong> € 220 |  11 encontros</li>
-    </ul>
+    <div class="pricing-grid"><article class="price-card"><p class="eyebrow">Mensal</p><p class="price">€ 25</p><p>1 encontro</p><a class="button" href="contato.html">Escolher este plano ↗</a></article><article class="price-card"><p class="eyebrow">Semestral</p><p class="price">€ 130</p><p>6 encontros</p><a class="button" href="contato.html">Escolher este plano ↗</a></article><article class="price-card"><p class="eyebrow">Anual</p><p class="price">€ 220</p><p>11 encontros</p><a class="button" href="contato.html">Escolher este plano ↗</a></article></div>
 
     <ul>
       <li>Os valores podem variar entre moedas. Consulte no momento da inscrição.</li>
@@ -50,17 +33,15 @@
     <ul>
       <li>MBWay: +351 934 549 607</li>
       <li>IBAN: PT50004587004036350596154</li>
-      <li>PayPal: <a href=\"https://paypal.me/vilarejo\">paypal.me/vilarejo</a></li>
+      <li>PayPal: <a href="https://paypal.me/vilarejo">paypal.me/vilarejo</a></li>
 
       <li>A participação só será confirmada quando fizer o pagamento da inscrição e enviar o comprovativo para Daniela no +351 934 549 607</li>
 
-      <li>❗️CANCELAMENTOS Plano mensal: Caso precise cancelar, faremos a devolução do valor da inscrição se o aviso for dado com pelo menos 3 dias de antecedência. No entanto, o valor NÃO poderá ser utilizado para o encontro do mês seguinte. Demais planos: Devolução proporcional ao cancelamento.</li>
+      <li>CANCELAMENTOS Plano mensal: Caso precise cancelar, faremos a devolução do valor da inscrição se o aviso for dado com pelo menos 3 dias de antecedência. No entanto, o valor NÃO poderá ser utilizado para o encontro do mês seguinte. Demais planos: Devolução proporcional ao cancelamento.</li>
     </ul>
   </main>
 
-  <footer>
-    <p>&copy; 2022 Clube de Leitura Vilarejo</p>
-  </footer>
+  <footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="index.html">VILAREJO</a><p>Leitura, escuta e comunidade.<br>A cada encontro, novos caminhos.</p></div><div><span class="eyebrow">ENCONTRE-NOS</span><a href="mailto:vilarejoleitura@gmail.com">vilarejoleitura@gmail.com</a><a href="https://www.instagram.com/vilarejo.pt/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><div><span class="eyebrow">FAÇA PARTE</span><a href="clubes.html">Clubes de leitura</a><a href="formacao/">Formação em escuta</a><a href="social.html">Vilarejo Social</a></div></div><div class="footer-bottom"><span>© Vilarejo · Desde 2022</span><a href="contato.html">Vamos conversar ↗</a></div></footer>
 
   <script src="script.js"></script>
 </body>

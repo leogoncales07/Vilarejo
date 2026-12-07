@@ -7,32 +7,17 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://kit.fontawesome.com/a2d9b62c7a.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="redesign.css">
+  <script src="navigation.js" defer></script>
+
 </head>
 <body class="social-theme"> 
-  <header>
-    <div class="container">
-      <img src="imagens/logo.png" alt="Logo do Vilarejo" class="logo" />
-      <nav>
-        <ul>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="clubes.html">Clubes</a></li>
-          <li><a href="livros.html">Livros</a></li>
-          <li><a href="social.html" class="active">Social</a></li>
-          <li><a href="planos.html">Planos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><header class="site-header"><div class="container"><a class="brand" href="index.html" aria-label="Vilarejo — início"><img src="formacao/assets/vilarejo-logo.png" alt="Vilarejo" class="logo"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu <span aria-hidden="true">☰</span></button><nav id="site-menu" aria-label="Navegação principal"><ul><li><a href="index.html">Início</a></li><li><a href="clubes.html">Clubes</a></li><li><a href="livros.html">Livros</a></li><li><a href="social.html" aria-current="page">Social</a></li><li><a href="planos.html">Planos</a></li><li><a href="formacao/">Formação</a></li><li><a href="contato.html">Contacto</a></li></ul></nav></div></header>
 
-  <main class="fade-in social-page">
-    <div class="social-header">
-      <img src="imagens/logo-social.jpeg" alt="Logo Vilarejo Social" class="img-social">
-    </div>
+  <main id="conteudo" class="fade-in social-page">
+    <p class="eyebrow">VILAREJO SOCIAL</p><h1>Literatura que abre<br><em>possibilidades.</em></h1><p class="lead">Espaços de leitura, escuta e diálogo em contexto prisional.</p>
 
     <section class="social-content">
       <p>O <strong>Vilarejo Social</strong> surgiu da motivação para formar leitores dentro do Sistema Prisional em Portugal, inspirado no projeto brasileiro <em>Remição em Rede</em>, que atua desde 2017 no Brasil com um programa estruturado para a diminuição de pena através da leitura.</p>
@@ -48,11 +33,11 @@
       <p>Em contexto prisional, a leitura literária contribui para:</p>
       
       <ul class="social-list">
-        <li><i class="fas fa-seedling"></i> o fortalecimento da subjetividade;</li>
-        <li><i class="fas fa-seedling"></i> o desenvolvimento de competências socioemocionais;</li>
-        <li><i class="fas fa-seedling"></i> o exercício da escuta, da argumentação e do diálogo;</li>
-        <li><i class="fas fa-seedling"></i> a redução de danos simbólicos e emocionais do encarceramento;</li>
-        <li><i class="fas fa-seedling"></i> a preparação para processos de reinserção social.</li>
+        <li> o fortalecimento da subjetividade;</li>
+        <li> o desenvolvimento de competências socioemocionais;</li>
+        <li> o exercício da escuta, da argumentação e do diálogo;</li>
+        <li> a redução de danos simbólicos e emocionais do encarceramento;</li>
+        <li> a preparação para processos de reinserção social.</li>
       </ul>
 
       <p>O Remição em Rede – Portugal propõe a criação de espaços contínuos de leitura, diálogo e reflexão, entendendo a literatura não como instrumento disciplinar, mas como experiência dialogante e transformadora.</p>
@@ -64,12 +49,12 @@
       
       <h3>Objetivos Específicos:</h3>
       <ul class="social-list">
-        <li><i class="fas fa-bullseye"></i> Implementar clubes de leitura literária regulares em estabelecimentos prisionais;</li>
-        <li><i class="fas fa-bullseye"></i> Garantir o acesso a obras literárias de curadoria bibliodiversa;</li>
-        <li><i class="fas fa-bullseye"></i> Estimular o diálogo, a escuta e o direito à palavra;</li>
-        <li><i class="fas fa-bullseye"></i> Desenvolver competências narrativas, críticas e socioemocionais;</li>
-        <li><i class="fas fa-bullseye"></i> Formar mediadoras de leitura para atuação em contexto prisional;</li>
-        <li><i class="fas fa-bullseye"></i> Fortalecer redes entre sistema prisional, sociedade civil e investidores sociais.</li>
+        <li> Implementar clubes de leitura literária regulares em estabelecimentos prisionais;</li>
+        <li> Garantir o acesso a obras literárias de curadoria bibliodiversa;</li>
+        <li> Estimular o diálogo, a escuta e o direito à palavra;</li>
+        <li> Desenvolver competências narrativas, críticas e socioemocionais;</li>
+        <li> Formar mediadoras de leitura para atuação em contexto prisional;</li>
+        <li> Fortalecer redes entre sistema prisional, sociedade civil e investidores sociais.</li>
       </ul>
       
       <div class="social-cta">
@@ -79,9 +64,7 @@
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2022 Clube de Leitura Vilarejo</p>
-  </footer>
+  <footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="index.html">VILAREJO</a><p>Leitura, escuta e comunidade.<br>A cada encontro, novos caminhos.</p></div><div><span class="eyebrow">ENCONTRE-NOS</span><a href="mailto:vilarejoleitura@gmail.com">vilarejoleitura@gmail.com</a><a href="https://www.instagram.com/vilarejo.pt/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><div><span class="eyebrow">FAÇA PARTE</span><a href="clubes.html">Clubes de leitura</a><a href="formacao/">Formação em escuta</a><a href="social.html">Vilarejo Social</a></div></div><div class="footer-bottom"><span>© Vilarejo · Desde 2022</span><a href="contato.html">Vamos conversar ↗</a></div></footer>
 
   <script src="script.js"></script>
 </body>

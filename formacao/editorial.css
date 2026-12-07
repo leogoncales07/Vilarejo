@@ -1,0 +1,19 @@
+.listening-art,.languages-art{background:#edf3f5;border:1px solid #dce5ea;padding:28px;overflow:hidden}
+.listening-diagram{position:relative;height:265px}
+.listening-circle{position:absolute;width:170px;height:170px;border:1px solid #547f9f;border-radius:50%;top:38px;transition:transform .6s}
+.circle-one{left:calc(50% - 130px)}
+.circle-two{left:calc(50% - 40px);background:#b3cbd72b}
+.listening-point{position:absolute;width:9px;height:9px;border-radius:50%;background:#233d52;left:calc(50% - 4px);top:119px}
+.word-one,.word-two{position:absolute;font-size:13px;font-weight:600;top:8px;color:#547f9f}
+.word-one{left:5px}.word-two{right:5px}
+.listening-between{position:absolute;left:0;right:0;bottom:0;text-align:center;font-size:25px;line-height:1.15;letter-spacing:-.04em;color:#233d52}
+.listening-art figcaption,.languages-art figcaption{margin-top:30px;padding-top:20px;border-top:1px solid #cddbe3;font-size:12px;line-height:1.8;color:#637584}
+.language-row{display:flex;align-items:center;gap:22px;padding:20px 0;border-bottom:1px solid #cddbe3}
+.language-row:last-of-type{border:0}
+.language-symbol{display:flex;align-items:center;justify-content:center;width:54px;height:54px;color:#547f9f;flex-shrink:0;font:36px Georgia,serif}
+.language-row>span:last-child{font-size:26px;letter-spacing:-.04em;line-height:1.25;color:#233d52}
+.language-row small{display:block;font-size:9px;letter-spacing:.13em;color:#637584;margin-bottom:8px}
+.languages-art{background:#f8f8f5}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.listening-art:hover .circle-one{transform:translateX(10px)}.listening-art:hover .circle-two{transform:translateX(-10px)}.language-symbol{transition:transform .3s}.language-row:hover .language-symbol{transform:translateY(-3px)}}
+@media(max-width:1100px) and (min-width:901px){.listening-art,.languages-art{padding:18px}.listening-circle{width:135px;height:135px;top:55px}.circle-one{left:calc(50% - 100px)}.circle-two{left:calc(50% - 35px)}.language-row{gap:12px}.language-row>span:last-child{font-size:22px}}
+@media(max-width:900px){.listening-art,.languages-art{width:100%;max-width:400px}}

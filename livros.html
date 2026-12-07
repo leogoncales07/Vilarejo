@@ -8,36 +8,23 @@
   <!-- Google Fonts - Tipografia Melhorada -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="style.css" />
-  <script src="https://kit.fontawesome.com/a2d9b62c7a.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="redesign.css">
+  <script src="navigation.js" defer></script>
+
 </head>
 <body>
-  <header>
-    <div class="container">
-      <img src="imagens/logo.png" alt="Logo do Vilarejo" class="logo" />
-      <nav>
-        <ul>
-          <li><a href="index.html">Início</a></li>
-          <li><a href="clubes.html">Clubes</a></li>
-          <li><a href="livros.html">Livros</a></li>
-          <li><a href="social.html">Social</a></li>
-          <li><a href="planos.html">Planos</a></li>
-          <li><a href="contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a><header class="site-header"><div class="container"><a class="brand" href="index.html" aria-label="Vilarejo — início"><img src="formacao/assets/vilarejo-logo.png" alt="Vilarejo" class="logo"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu <span aria-hidden="true">☰</span></button><nav id="site-menu" aria-label="Navegação principal"><ul><li><a href="index.html">Início</a></li><li><a href="clubes.html">Clubes</a></li><li><a href="livros.html" aria-current="page">Livros</a></li><li><a href="social.html">Social</a></li><li><a href="planos.html">Planos</a></li><li><a href="formacao/">Formação</a></li><li><a href="contato.html">Contacto</a></li></ul></nav></div></header>
 
-  <main class="livros-main">
+  <main id="conteudo" class="livros-main">
     
 
     <section class="content">
-      <h1>📖 Clubes de Leitura Ciclo 26/27</h1>
+      <p class="eyebrow">PROGRAMA DE LEITURAS · 2026/2027</p><h1>Histórias para ler.<br><em>Encontros para partilhar.</em></h1><div class="actions"><a class="button button-outline" href="#lisboa">Lisboa ↓</a><a class="button button-outline" href="#cascais">Cascais ↓</a></div>
 
       <section id="lisboa">
-        <h2>Presencial em LISBOA📍 - Giro pelos Livros</h2>
+        <h2>Lisboa · Giro pelos Livros</h2>
         <ul>
 <li>
   8 e 10 de Setembro<br>
@@ -103,7 +90,7 @@
       </section>
 
       <section id="cascais">
-        <h2>Presencial em CASCAIS - Livraria Déjà Lu📍</h2>
+        <h2>Cascais · Livraria Déjà Lu</h2>
         <ul>
  <li>
   23 e 24 de Setembro<br>
@@ -160,18 +147,11 @@
   Nada Cresce ao Luar, de Torborg Nedreaas
 </li>
 </ul>
+</section>
+</section>
+</main>
 
-      </section>
-
-      </section>
-
-      </section>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2022 Clube de Leitura Vilarejo</p>
-  </footer>
+  <footer class="site-footer"><div class="footer-inner"><div><a class="footer-brand" href="index.html">VILAREJO</a><p>Leitura, escuta e comunidade.<br>A cada encontro, novos caminhos.</p></div><div><span class="eyebrow">ENCONTRE-NOS</span><a href="mailto:vilarejoleitura@gmail.com">vilarejoleitura@gmail.com</a><a href="https://www.instagram.com/vilarejo.pt/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div><div><span class="eyebrow">FAÇA PARTE</span><a href="clubes.html">Clubes de leitura</a><a href="formacao/">Formação em escuta</a><a href="social.html">Vilarejo Social</a></div></div><div class="footer-bottom"><span>© Vilarejo · Desde 2022</span><a href="contato.html">Vamos conversar ↗</a></div></footer>
 
   <script src="script.js"></script>
 </body>

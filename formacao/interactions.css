@@ -1,0 +1,18 @@
+/* Subtle emphasis shared by pointer and keyboard interactions. */
+.mediator-grid article{transition:transform .25s}
+.mediator-grid article:hover{transform:translateY(-4px)}
+.mediator-grid article>img{transition:box-shadow .25s}
+.mediator-grid article:hover>img{box-shadow:0 12px 28px #233d521a}
+.mediator-grid article>img{height:auto}
+@media(prefers-reduced-motion:reduce){.mediator-grid article,.mediator-grid article>img{transition:none!important;transform:none!important}}
+.module,.session,.form-panel{transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}
+.journey .module:hover,.journey .module:focus-within{background:#e5eef3;border-top-color:var(--accent);transform:translateY(-4px);box-shadow:0 10px 24px #233d520a}
+.session:hover,.session:focus-within{background:var(--soft);border-color:var(--accent);box-shadow:0 10px 24px #233d520a}
+.form-panel:focus-within{border-color:var(--accent);box-shadow:0 14px 35px #233d5210}
+.site-header nav>a,.email-link,.footer a,.back-button{transition:color .2s,background .2s,box-shadow .2s}
+.site-header nav>a:hover,.site-header nav>a:focus-visible,.email-link:hover,.footer a:hover{color:var(--accent)}
+.button:focus-visible,.back-button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.button:hover{box-shadow:0 10px 24px #233d5220}
+.hero-visual img{transition:transform .65s,filter .65s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.hero-visual:hover img{transform:scale(1.035);filter:saturate(1)}}
+@media(prefers-reduced-motion:reduce){.module,.session,.form-panel,.hero-visual img{transition:none!important;transform:none!important}}

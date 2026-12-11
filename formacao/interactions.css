@@ -13,6 +13,9 @@
 .site-header nav>a:hover,.site-header nav>a:focus-visible,.email-link:hover,.footer a:hover{color:var(--accent)}
 .button:focus-visible,.back-button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
 .button:hover{box-shadow:0 10px 24px #233d5220}
-.hero-visual img{transition:transform .65s,filter .65s}
+.hero-visual{width:100%;max-width:380px;height:530px;margin-left:auto}
+.hero-visual img{display:block;object-position:center bottom;filter:none;transition:transform .65s}
+@media(max-width:900px){.hero-visual{max-width:100%;height:420px;margin-left:0}.hero-visual img{object-position:center bottom}}
+@media(max-width:560px){.hero-visual{height:360px}}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.hero-visual:hover img{transform:scale(1.035);filter:saturate(1)}}
 @media(prefers-reduced-motion:reduce){.module,.session,.form-panel,.hero-visual img{transition:none!important;transform:none!important}}

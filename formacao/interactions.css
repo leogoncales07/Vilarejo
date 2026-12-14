@@ -1,4 +1,6 @@
 /* Subtle emphasis shared by pointer and keyboard interactions. */
+.submit-button:disabled{cursor:default;opacity:.75;transform:none;box-shadow:none}
+.form-status.pending{color:var(--muted)}
 .mediator-grid article{transition:transform .25s}
 .mediator-grid article:hover{transform:translateY(-4px)}
 .mediator-grid article>img{transition:box-shadow .25s}
